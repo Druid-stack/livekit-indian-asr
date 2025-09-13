@@ -1,0 +1,38 @@
+# Virtual environment
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# Whisper model cache
+~/.cache/whisper/
+
+# Environment variables
+.env
+*.env
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Audio files (optional - might be large)
+*.wav
+*.mp3
+*.flac
+
+# Model files (optional - might be large)
+*.h5
+*.pb
+*.pkl
+*.model
+
+# Logs
+*.log
